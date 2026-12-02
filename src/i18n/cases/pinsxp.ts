@@ -11,7 +11,7 @@ const es = {
     'Diseñar, estructurar y escalar desde cero Compass, un sistema de diseño robusto, accesible (WCAG) y altamente tokenizado, optimizando los flujos de trabajo con herramientas de inteligencia artificial y protocolos avanzados.',
   details: [
     { label: 'Cliente', value: 'PinsXP (startup estadounidense)' },
-    { label: 'Rol', value: 'Lead Product Designer' },
+    { label: 'Rol', value: 'Senior Product Designer' },
     { label: 'Empresa', value: 'Darient' },
     { label: 'Ubicación', value: 'Madrid, España' },
     { label: 'Tipo', value: 'Sistema de diseño' },
@@ -158,7 +158,7 @@ const en: typeof es = {
     'Design, structure and scale Compass from scratch: a robust, accessible (WCAG) and highly tokenised design system, with workflows optimised through artificial intelligence tools and advanced protocols.',
   details: [
     { label: 'Client', value: 'PinsXP (US startup)' },
-    { label: 'Role', value: 'Lead Product Designer' },
+    { label: 'Role', value: 'Senior Product Designer' },
     { label: 'Company', value: 'Darient' },
     { label: 'Location', value: 'Madrid, Spain' },
     { label: 'Type', value: 'Design system' },

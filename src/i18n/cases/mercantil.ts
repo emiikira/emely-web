@@ -10,7 +10,7 @@ const es = {
   brief: 'Rediseñar la aplicación de banca móvil de Mercantil Banco Panamá para los clientes que viven en Venezuela.',
   details: [
     { label: 'Cliente', value: 'Mercantil Banco' },
-    { label: 'Rol', value: 'Diseñadora UX/UI' },
+    { label: 'Rol', value: 'UX/UI Designer' },
     { label: 'Ubicación', value: 'Ciudad de Panamá, Panamá' },
     { label: 'Tipo', value: 'Banca móvil' },
   ],

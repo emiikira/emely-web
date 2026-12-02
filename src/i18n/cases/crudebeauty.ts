@@ -11,7 +11,7 @@ const es = {
     'Diseñar el sitio web y la tienda online de CrudeBeauty para presentar al mercado esta nueva marca de aceites esenciales de origen orgánico.',
   details: [
     { label: 'Cliente', value: 'CrudeBeauty' },
-    { label: 'Rol', value: 'Diseñadora UX/UI' },
+    { label: 'Rol', value: 'UX/UI Designer' },
     { label: 'Ubicación', value: 'Madrid, España' },
     { label: 'Tipo', value: 'E-commerce y branding' },
   ],

@@ -11,7 +11,7 @@ const es = {
   brief: 'Investigar el problema y presentar al centro una propuesta de app que sustituya las citas por teléfono.',
   details: [
     { label: 'Cliente', value: 'Centro médico privado' },
-    { label: 'Rol', value: 'Diseñadora UX/UI' },
+    { label: 'Rol', value: 'UX/UI Designer' },
     { label: 'Ubicación', value: 'Madrid, España' },
     { label: 'Tipo', value: 'App de salud' },
   ],

@@ -11,7 +11,7 @@ const es = {
     'Diseñar una app móvil que funcione como calculadora de ahorro: que permita calcular y planificar los ahorros en función de distintas variables financieras.',
   details: [
     { label: 'Cliente', value: 'in99' },
-    { label: 'Rol', value: 'Diseñadora UX/UI' },
+    { label: 'Rol', value: 'Product & UX/UI Designer' },
     { label: 'Ubicación', value: 'Madrid, España' },
     { label: 'Tipo', value: 'App móvil fintech' },
   ],
@@ -277,7 +277,7 @@ const en: typeof es = {
     'Design a mobile app that works as a savings calculator, letting people calculate and plan their savings based on different financial variables.',
   details: [
     { label: 'Client', value: 'in99' },
-    { label: 'Role', value: 'UX/UI Designer' },
+    { label: 'Role', value: 'Product & UX/UI Designer' },
     { label: 'Location', value: 'Madrid, Spain' },
     { label: 'Type', value: 'Fintech mobile app' },
   ],
